@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VALCER | Taller Automotriz</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--rojo:#b71c1c;--gris:#1c1f22;--fondo:#f4f6f8;}
+body{font-family:'Poppins',sans-serif;margin:0;background:var(--fondo);} 
+header{background:var(--gris);color:white;text-align:center;padding:20px;} 
+header img{width:100px;} 
+nav{background:#111;text-align:center;padding:10px;} 
+nav a{color:white;margin:0 10px;text-decoration:none;} 
+.hero{background:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url('https://images.unsplash.com/photo-1515923162033-3d4c7c6e5d3b');background-size:cover;color:white;text-align:center;padding:100px 20px;} 
+.hero h1{font-size:42px;} 
+.hero p{font-size:18px;color:#ddd;} 
+.btn{background:var(--rojo);color:white;padding:14px 22px;text-decoration:none;border-radius:6px;display:inline-block;margin-top:15px;font-weight:600;} 
+.container{max-width:1100px;margin:auto;padding:40px 20px;} 
+.section{margin-bottom:50px;} 
+h2{border-left:5px solid var(--rojo);padding-left:10px;} 
+.cards{display:flex;flex-wrap:wrap;gap:20px;} 
+.card{flex:1;min-width:250px;background:white;padding:20px;border-radius:10px;box-shadow:0 5px 10px rgba(0,0,0,0.1);} 
+.price{font-size:22px;color:var(--rojo);font-weight:700;margin-top:10px;} 
+.badge{background:#000;color:#fff;padding:6px 10px;border-radius:6px;font-size:12px;display:inline-block;margin-bottom:8px;} 
+.banner{background:var(--rojo);color:white;padding:20px;border-radius:10px;text-align:center;font-weight:700;}
+.stats{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;}
+.stat{flex:1;background:var(--rojo);color:white;padding:25px;border-radius:10px;text-align:center;font-size:20px;font-weight:700;}
+.video-container{background:white;padding:20px;border-radius:10px;box-shadow:0 5px 10px rgba(0,0,0,0.1);text-align:center;}
+video{width:100%;border-radius:10px;}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:18px;border-radius:50%;text-decoration:none;font-size:20px;} 
+footer{background:var(--gris);color:white;text-align:center;padding:20px;} 
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.png">
+<h1>VALCER</h1>
+<p>Taller Automotriz</p>
+</header>
+
+<nav>
+<a href="#servicios">Servicios</a>
+<a href="#hojalateria">Hojalatería</a>
+<a href="#resultados">Resultados</a>
+<a href="#promo">Promociones</a>
+<a href="#beneficios">Beneficios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+<h1>¡DEJA TU AUTO COMO NUEVO HOY!</h1>
+<p>Servicio rápido, económico y confiable en Apizaco, Tlaxcala. ¡Atención inmediata!</p>
+<a href="https://wa.me/522212631439" class="btn">Cotizar por WhatsApp</a>
+</section>
+
+<div class="container">
+
+<!-- CONTADOR -->
+<div class="section" data-aos="fade-up">
+<h2>Resultados que hablan por nosotros</h2>
+<div class="stats">
+<div class="stat">+200 Autos Reparados</div>
+<div class="stat">+100 Clientes Satisfechos</div>
+<div class="stat">100% Calidad Garantizada</div>
+</div>
+</div>
+
+<div id="servicios" class="section">
+<h2>Servicios Más Solicitados</h2>
+<div class="cards">
+<div class="card"><span class="badge">TOP</span>Cambio de aceite y filtros<div class="price">Desde $499</div></div>
+<div class="card">Revisión de frenos<div class="price">Diagnóstico GRATIS</div></div>
+<div class="card">Afinación básica<div class="price">Desde $699</div></div>
+<div class="card">Diagnóstico general<div class="price">Sin costo al contratar</div></div>
+</div>
+</div>
+
+<!-- HOJALATERIA -->
+<div id="hojalateria" class="section">
+<h2>🔥 Hojalatería y Pintura</h2>
+<div class="banner">¡Recupera la estética de tu auto como si fuera nuevo!</div>
+<br>
+<div class="cards">
+<div class="card"><strong>Reparación de golpes</strong><p>Eliminamos abolladuras y daños por choques.</p><div class="price">Cotización GRATIS</div></div>
+<div class="card"><strong>Pintura automotriz</strong><p>Acabado profesional con alta durabilidad.</p><div class="price">Desde $1,500</div></div>
+<div class="card"><strong>Pulido y detallado</strong><p>Devuelve el brillo original a tu vehículo.</p><div class="price">Desde $399</div></div>
+</div>
+<br>
+<div class="cards">
+<div class="card">🚗 Antes / Después garantizado</div>
+<div class="card">🎯 Resultados visibles desde el primer día</div>
+<div class="card">⚡ Entrega rápida</div>
+</div>
+<br>
+<a href="https://wa.me/522212631439" class="btn">¡Quiero cotizar mi reparación!</a>
+</div>
+
+<!-- VIDEO -->
+<div id="resultados" class="section">
+<h2>Antes y Después (Resultados reales)</h2>
+<div class="video-container">
+<p><strong>Mira cómo transformamos los vehículos de nuestros clientes:</strong></p>
+<video controls>
+<source src="video.mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+</div>
+</div>
+
+<div id="promo" class="section">
+<h2>🔥 Promociones</h2>
+<div class="cards">
+<div class="card">✔ Cambio de aceite + revisión general GRATIS</div>
+<div class="card">✔ 10% de descuento en tu primer servicio</div>
+<div class="card">✔ Atención inmediata sin cita</div>
+</div>
+</div>
+
+<div id="beneficios" class="section">
+<h2>¿Por qué elegir VALCER?</h2>
+<div class="cards">
+<div class="card">🚗 Servicio rápido (mismo día)</div>
+<div class="card">👨‍🔧 Técnicos capacitados</div>
+<div class="card">💰 Precios accesibles</div>
+<div class="card">📍 Priv. 20 de Noviembre 124, Santa Rosa, 90340, Apizaco, Tlaxcala</div>
+</div>
+</div>
+
+<div id="contacto" class="section">
+<h2>Contacto</h2>
+<p>📍 Priv. 20 de Noviembre 124, Santa Rosa, 90340, Apizaco, Tlaxcala</p>
+<p>📩 tallerautomotrizvalcer@gmail.com</p>
+<a class="btn" href="https://wa.me/522212631439">WhatsApp</a>
+<a class="btn" href="https://www.facebook.com/p/Taller-Automotriz-Valcer-61551955106036/">Facebook</a>
+</div>
+
+</div>
+
+<a href="https://wa.me/522212631439" class="whatsapp">💬</a>
+
+<footer>
+<p>© 2026 VALCER Taller Automotriz</p>
+</footer>
+
+</body>
+</html>
